@@ -44,6 +44,7 @@ public class PeliculaDAO implements DAO<Pelicula>{
             pstmt.setString(1, generoNuevo);
             pstmt.setString(2, generoAntiguo);
             pstmt.executeUpdate();
+            System.out.println("Cambio exitoso");
 
         }
         return Optional.empty();

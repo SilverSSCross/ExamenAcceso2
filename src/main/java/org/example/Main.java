@@ -29,6 +29,6 @@ public class Main {
 
 
         //Probar sacar numero de peliculas
-        System.out.println(pd.numOfPeliculas());
+        System.out.println("Hay "+pd.numOfPeliculas()+" peliculas");
     }
 }
